@@ -135,42 +135,42 @@ Sunday                   8407 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-Markdown                 25 hrs 29 mins      ███████████░░░░░░░░░░░░░░   43.08 % 
-JavaScript               25 hrs              ███████████░░░░░░░░░░░░░░   42.26 % 
-Other                    3 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
-Text                     3 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
-Diff                     27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+Markdown                 24 hrs 55 mins      ███████████░░░░░░░░░░░░░░   45.71 % 
+JavaScript               22 hrs 38 mins      ██████████░░░░░░░░░░░░░░░   41.51 % 
+Text                     3 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
+Other                    2 hrs 32 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+Diff                     26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
 🔥 Editors: 
-Claude Code              58 hrs 13 mins      █████████████████████████   98.41 % 
-VS Code                  40 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
-WebStorm                 15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Claude Code              53 hrs 56 mins      █████████████████████████   98.91 % 
+VS Code                  23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+WebStorm                 11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 
 💻 Operating System: 
-Windows                  59 hrs 10 mins      █████████████████████████   100.00 % 
+Windows                  54 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 hrs (99.71%)
+⏱ AI Coding Time: 54 hrs 28 mins (99.87%)
 
-✍️ 16,297 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 15,665 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 52,064,212 Input Tokens, 9,615,247 Output Tokens
+🔤 48,146,092 Input Tokens, 8,747,307 Output Tokens
 
-💵 $859.15 Estimated AI Cost This Week
+💵 $797.03 Estimated AI Cost This Week
 
-🧠 74 AI Sessions, 1494 AI Prompts
+🧠 74 AI Sessions, 1442 AI Prompts
 
-Opus                     16,458 lines        ███████████████████████░░   91.61 % 
-Sonnet                   1,508 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
+Opus                     15,961 lines        ███████████████████████░░   92.65 % 
+Sonnet                   1,267 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,818 characters per prompt
-🔁 Iterative Prompter — average 20 prompts per session
+📚 Verbose Prompter — average 2,820 characters per prompt
+🔁 Iterative Prompter — average 19 prompts per session
 🚀 High AI Trust — 0.01% of changed lines were hand-edited
 ```
 
@@ -187,7 +187,7 @@ Dart                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on December 25, 2026 UTC
+ Last Updated on December 26, 2026 UTC
 <!--END_SECTION:waka-->
 
 <!-- 🚧 **My Todoist Stats:** -->
