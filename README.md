@@ -106,26 +106,26 @@ Hi, I'm [Arslan](https://www.arslanameer.com), a Full Stack Engineer 🚀 from P
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C119%20hrs%2029%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-70.98%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-68.03%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1440 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
-🌆 Daytime                14644 commits       █████░░░░░░░░░░░░░░░░░░░░   21.07 % 
-🌃 Evening                27117 commits       ██████████░░░░░░░░░░░░░░░   39.02 % 
-🌙 Night                  26297 commits       █████████░░░░░░░░░░░░░░░░   37.84 % 
+🌞 Morning                1430 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+🌆 Daytime                14318 commits       █████░░░░░░░░░░░░░░░░░░░░   20.83 % 
+🌃 Evening                26771 commits       ██████████░░░░░░░░░░░░░░░   38.95 % 
+🌙 Night                  26214 commits       ██████████░░░░░░░░░░░░░░░   38.14 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   10420 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
-Tuesday                  10740 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
-Wednesday                10197 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-Thursday                 11060 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
-Friday                   11806 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-Saturday                 6868 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
-Sunday                   8407 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
+Monday                   10325 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
+Tuesday                  10590 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
+Wednesday                10010 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
+Thursday                 10840 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
+Friday                   11733 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
+Saturday                 6831 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.94 % 
+Sunday                   8404 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
 ```
 
 
@@ -187,7 +187,7 @@ Dart                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on December 27, 2026 UTC
+ Last Updated on December 28, 2026 UTC
 <!--END_SECTION:waka-->
 
 <!-- 🚧 **My Todoist Stats:** -->
