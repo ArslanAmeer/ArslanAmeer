@@ -106,26 +106,26 @@ Hi, I'm [Arslan](https://www.arslanameer.com), a Full Stack Engineer 🚀 from P
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C130%20hrs%2018%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-71.56%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-67.14%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1446 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
-🌆 Daytime                14982 commits       █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
-🌃 Evening                28137 commits       ██████████░░░░░░░░░░░░░░░   39.15 % 
-🌙 Night                  27305 commits       █████████░░░░░░░░░░░░░░░░   37.99 % 
+🌞 Morning                1400 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+🌆 Daytime                14293 commits       █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
+🌃 Evening                26946 commits       ██████████░░░░░░░░░░░░░░░   39.30 % 
+🌙 Night                  25927 commits       █████████░░░░░░░░░░░░░░░░   37.81 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   10739 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-Tuesday                  11080 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
-Wednesday                10524 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
-Thursday                 11397 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.86 % 
-Friday                   12222 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
-Saturday                 7137 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-Sunday                   8771 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+Monday                   10124 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.77 % 
+Tuesday                  10598 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
+Wednesday                10262 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
+Thursday                 11092 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+Friday                   11864 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
+Saturday                 6845 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+Sunday                   7781 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
 ```
 
 
