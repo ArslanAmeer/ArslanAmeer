@@ -102,9 +102,9 @@ Hi, I'm [Arslan](https://www.arslanameer.com), a Full Stack Engineer 🚀 from P
 <hr/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C526%20hrs%208%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C529%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C126%20hrs%2044%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C130%20hrs%2018%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-71.56%20million%20lines%20of%20code-blue?style=flat)
 
@@ -135,42 +135,41 @@ Sunday                   8771 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-Markdown                 25 hrs 26 mins      ███████████░░░░░░░░░░░░░░   44.19 % 
-JavaScript               19 hrs 59 mins      █████████░░░░░░░░░░░░░░░░   34.73 % 
-Other                    5 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
-Text                     4 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
-Diff                     26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+Markdown                 17 hrs 26 mins      ██████████░░░░░░░░░░░░░░░   39.59 % 
+JavaScript               14 hrs 52 mins      ████████░░░░░░░░░░░░░░░░░   33.75 % 
+Other                    6 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
+Text                     4 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
+Bash                     45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 
 🔥 Editors: 
-Claude Code              57 hrs 6 mins       █████████████████████████   99.18 % 
-VS Code                  27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
-WebStorm                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Claude Code              43 hrs 26 mins      █████████████████████████   98.59 % 
+VS Code                  37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
 
 💻 Operating System: 
-Windows                  57 hrs 34 mins      █████████████████████████   100.00 % 
+Windows                  44 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 57 hrs 30 mins (99.88%)
+⏱ AI Coding Time: 43 hrs 54 mins (99.65%)
 
-✍️ 11,601 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 6,378 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 52,273,719 Input Tokens, 8,936,481 Output Tokens
+🔤 36,918,315 Input Tokens, 6,614,787 Output Tokens
 
-💵 $781.97 Estimated AI Cost This Week
+💵 $579.07 Estimated AI Cost This Week
 
-🧠 76 AI Sessions, 1506 AI Prompts
+🧠 65 AI Sessions, 1149 AI Prompts
 
-Opus                     11,368 lines        ██████████████████████░░░   89.16 % 
-Sonnet                   1,382 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+Opus                     6,547 lines         ████████████████████████░   96.58 % 
+Sonnet                   232 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,823 characters per prompt
-🔁 Iterative Prompter — average 20 prompts per session
+📚 Verbose Prompter — average 2,768 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
 🚀 High AI Trust — 0.01% of changed lines were hand-edited
 ```
 
@@ -187,7 +186,7 @@ Dart                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on December 29, 2026 UTC
+ Last Updated on December 30, 2026 UTC
 <!--END_SECTION:waka-->
 
 <!-- 🚧 **My Todoist Stats:** -->
