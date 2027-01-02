@@ -114,7 +114,7 @@ Hi, I'm [Arslan](https://www.arslanameer.com), a Full Stack Engineer 🚀 from P
 🌞 Morning                1440 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 🌆 Daytime                15591 commits       █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
 🌃 Evening                29201 commits       ██████████░░░░░░░░░░░░░░░   39.11 % 
-🌙 Night                  28435 commits       ██████████░░░░░░░░░░░░░░░   38.08 % 
+🌙 Night                  28436 commits       ██████████░░░░░░░░░░░░░░░   38.08 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
@@ -124,7 +124,7 @@ Tuesday                  11594 commits       ████░░░░░░░�
 Wednesday                10870 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
 Thursday                 11865 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
 Friday                   12816 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
-Saturday                 7373 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
+Saturday                 7374 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
 Sunday                   9025 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
 ```
 
@@ -135,40 +135,40 @@ Sunday                   9025 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Karachi
 
 💬 Programming Languages: 
-Markdown                 19 hrs 47 mins      ██████████░░░░░░░░░░░░░░░   41.77 % 
-JavaScript               10 hrs 54 mins      ██████░░░░░░░░░░░░░░░░░░░   23.04 % 
-Other                    9 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
-Text                     5 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
-Bash                     49 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Markdown                 16 hrs 6 mins       ██████████░░░░░░░░░░░░░░░   41.61 % 
+Other                    9 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   24.96 % 
+JavaScript               8 hrs 32 mins       ██████░░░░░░░░░░░░░░░░░░░   22.07 % 
+Text                     3 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
+Bash                     49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
 
 🔥 Editors: 
-Claude Code              46 hrs 58 mins      █████████████████████████   99.17 % 
-VS Code                  23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+Claude Code              38 hrs 20 mins      █████████████████████████   99.00 % 
+VS Code                  23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
 
 💻 Operating System: 
-Windows                  47 hrs 22 mins      █████████████████████████   100.00 % 
+Windows                  38 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 47 hrs 11 mins (99.62%)
+⏱ AI Coding Time: 38 hrs 32 mins (99.53%)
 
-✍️ 5,681 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 4,541 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 41,215,537 Input Tokens, 7,045,039 Output Tokens
+🔤 37,171,722 Input Tokens, 6,325,965 Output Tokens
 
-💵 $638.19 Estimated AI Cost This Week
+💵 $574.74 Estimated AI Cost This Week
 
-🧠 63 AI Sessions, 1146 AI Prompts
+🧠 53 AI Sessions, 972 AI Prompts
 
-Opus                     4,780 lines         █████████████████████░░░░   83.98 % 
-Sonnet                   912 lines           ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
+Opus                     4,068 lines         ██████████████████████░░░   89.39 % 
+Sonnet                   483 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,965 characters per prompt
+📚 Verbose Prompter — average 3,058 characters per prompt
 🔁 Iterative Prompter — average 18 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -186,7 +186,7 @@ Dart                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on January 01, 2027 UTC
+ Last Updated on January 02, 2027 UTC
 <!--END_SECTION:waka-->
 
 <!-- 🚧 **My Todoist Stats:** -->
